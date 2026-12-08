@@ -1,0 +1,12 @@
+{"tag": "sw_s488_U62464_d16_lr0.0025", "args": {"d": 16, "layers": 3, "heads": 1, "seq": 128, "batch": 16, "steps": 488, "lr": 0.0025, "unique_tokens": 62464, "eval_tokens": 65536}}
+{"tag": "sw_s488_U62464_d16_lr0.0045", "args": {"d": 16, "layers": 3, "heads": 1, "seq": 128, "batch": 16, "steps": 488, "lr": 0.0045, "unique_tokens": 62464, "eval_tokens": 65536}}
+{"tag": "sw_s488_U62464_d16_lr0.008", "args": {"d": 16, "layers": 3, "heads": 1, "seq": 128, "batch": 16, "steps": 488, "lr": 0.008, "unique_tokens": 62464, "eval_tokens": 65536}}
+{"tag": "sw_s244_U31232_d24_lr0.0015", "args": {"d": 24, "layers": 3, "heads": 2, "seq": 128, "batch": 16, "steps": 244, "lr": 0.0015, "unique_tokens": 31232, "eval_tokens": 65536}}
+{"tag": "sw_s244_U31232_d24_lr0.0025", "args": {"d": 24, "layers": 3, "heads": 2, "seq": 128, "batch": 16, "steps": 244, "lr": 0.0025, "unique_tokens": 31232, "eval_tokens": 65536}}
+{"tag": "sw_s244_U31232_d24_lr0.004", "args": {"d": 24, "layers": 3, "heads": 2, "seq": 128, "batch": 16, "steps": 244, "lr": 0.004, "unique_tokens": 31232, "eval_tokens": 65536}}
+{"tag": "sw_s244_U31232_d16_lr0.002", "args": {"d": 16, "layers": 3, "heads": 1, "seq": 128, "batch": 16, "steps": 244, "lr": 0.002, "unique_tokens": 31232, "eval_tokens": 65536}}
+{"tag": "sw_s244_U31232_d16_lr0.0035", "args": {"d": 16, "layers": 3, "heads": 1, "seq": 128, "batch": 16, "steps": 244, "lr": 0.0035, "unique_tokens": 31232, "eval_tokens": 65536}}
+{"tag": "sw_s244_U31232_d16_lr0.006", "args": {"d": 16, "layers": 3, "heads": 1, "seq": 128, "batch": 16, "steps": 244, "lr": 0.006, "unique_tokens": 31232, "eval_tokens": 65536}}
+{"tag": "sw_s244_U62464_d24_lr0.003", "args": {"d": 24, "layers": 3, "heads": 2, "seq": 128, "batch": 16, "steps": 244, "lr": 0.003, "unique_tokens": 62464, "eval_tokens": 65536}}
+{"tag": "sw_s244_U62464_d24_lr0.005", "args": {"d": 24, "layers": 3, "heads": 2, "seq": 128, "batch": 16, "steps": 244, "lr": 0.005, "unique_tokens": 62464, "eval_tokens": 65536}}
+{"tag": "sw_s244_U62464_d24_lr0.008", "args": {"d": 24, "layers": 3, "heads": 2, "seq": 128, "batch": 16, "steps": 244, "lr": 0.008, "unique_tokens": 62464, "eval_tokens": 65536}}
